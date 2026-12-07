@@ -1,0 +1,5 @@
+# WorkBuddy 账号轮换 —— 单行注册。
+# entry id 固定为 workbuddy-rotation：客户端卡片的 settings 作用域按这个 id 匹配。
+- insert:
+    - id: workbuddy-rotation
+      name: dsh-workbuddy-rotation
