@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "WorkBuddy Account Rotation",
+    "description": "Rotate between WorkBuddy accounts by request count to spread usage and avoid per-account rate limits."
+  },
+  "card": {
+    "title": "WorkBuddy Account Rotation",
+    "hint": "Rotates by actual request count; idle time does not consume quota."
+  }
+}
