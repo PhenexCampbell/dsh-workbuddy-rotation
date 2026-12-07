@@ -1,6 +1,6 @@
 {
   "name": "dsh-workbuddy-rotation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "WorkBuddy 账号配额轮换：按请求次数切换账号，附配置卡与切换日志",
   "displayName": "WorkBuddy 账号轮换",
