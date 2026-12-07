@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "WorkBuddy 账号轮换",
+    "description": "按请求次数在多个 WorkBuddy 账号间轮换，摊平用量，避免单号被限流。"
+  },
+  "card": {
+    "title": "WorkBuddy 账号轮换",
+    "hint": "按实际请求次数切换账号；闲置时段不消耗配额。"
+  }
+}
